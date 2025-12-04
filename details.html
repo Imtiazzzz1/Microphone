@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Details</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 20px;
+        background: linear-gradient(135deg, #181826, #28283c);
+        font-family: Poppins, sans-serif;
+        color: white;
+        min-height: 100vh;
+    }
+
+    .card {
+        max-width: 450px;
+        margin: auto;
+        padding: 20px;
+        border-radius: 20px;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        border: 1px solid rgba(255,255,255,0.15);
+        animation: fadeIn 0.6s ease-in-out;
+        
+
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 15px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+
+    h2 {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 26px;
+        font-weight: 600;
+    }
+
+    p {
+        text-align: center;
+        margin: 10px 0 20px;
+        opacity: 0.85;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        border-radius: 12px;
+        background: #ff4f70;
+        border: none;
+        font-size: 18px;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ff2d54;
+    }
+
+    img {
+    width: 100%;
+    height: auto;          /* original size */
+    object-fit: contain;   /* no crop */
+    border-radius: 15px;
+}
+.buy-btn {
+    display: block;
+    text-align: center;
+    width: 50%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #00c16e;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.buy-btn:hover {
+    background: #009f5a;
+}
+
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;  /* keep original image size */
+    }
+
+    .buy-btn, button {
+        width: 100%;   /* full width on mobile */
+        font-size: 16px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 13px;
+    }
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="card">
+    <img id="img">
+    <h2 id="title"></h2>
+    <p id="desc"></p>
+    <a id="buyBtn" class="buy-btn" target="_blank"> Buy Now </a> <br>
+    <button onclick="history.back()">← Back to Categories</button>
+</div>
+
+<script>
+const d = JSON.parse(localStorage.getItem("details"));
+
+document.getElementById("title").textContent = d.title;
+document.getElementById("desc").textContent = d.desc;
+document.getElementById("img").src = d.image;
+document.getElementById("buyBtn").href = d.buyLink;
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Product Categories</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Poppins, sans-serif;
+        background: linear-gradient(135deg, #1e1e2f, #2d2d44);
+        min-height: 100vh;
+        padding: 20px;
+        color: white;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 25px;
+        letter-spacing: 1px;
+    }
+
+    .grid {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    }
+
+    .card {
+        backdrop-filter: blur(15px);
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255,255,255,0.15);
+        padding: 15px;
+        border-radius: 18px;
+        text-align: center;
+        transition: 0.3s;
+        cursor: pointer;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    .card:hover {
+        transform: translateY(-7px);
+        background: rgba(255, 255, 255, 0.18);
+    }
+
+    .card img {
+        width: 100%;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 14px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .title {
+        margin-top: 12px;
+        font-size: 18px;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+}
+        .card img {
+    width: 100%;
+    height: auto;          /* keep original size */
+    object-fit: contain;   /* do NOT crop */
+    border-radius: 14px;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr; /* Single column on small screens */
+        gap: 15px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card img {
+        height: auto;  /* keep original size */
+        max-height: 200px; /* optional limit */
+    }
+
+    .title {
+        font-size: 16px;
+    }
+
+    div[style*="text-align:left"] {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .buy-btn, button {
+        font-size: 16px;
+        padding: 10px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>Ai 5 ta best 2025 er jonno</h1>
+<br> <br> <br>
+
+<div class="grid">
+    <div class="card" onclick="openDetails('Ulanzi WM-10','The Ulanzi WM-10 Lavalier Wireless Microphone is a flexible and portable audio recording solution for content producers and professionals. This microphone is ideal for vloggers, filmmakers, podcasters, and event hosts since it operates smoothly and produces high-quality audio. The Ulanzi WM-10 Microphones tiny shape makes it inconspicuous and simple to clip onto surfaces, offering ease during usage. It uses wireless technology with a steady communication range of up to 10 meters, allowing for freedom of movement during activities such as interviews, live streaming, lessons, and on-the-go video recording.','https://www.startech.com.bd/image/cache/catalog/microphone/ulanzi/wm-10/wm-10-500x500.webp',' https://alflip.com/product/ulanzi-wm-10-wireless-microphone')">
+        <img src="https://www.startech.com.bd/image/cache/catalog/microphone/ulanzi/wm-10/wm-10-500x500.webp">
+
+        <div class="title">Ulanzi WM-10 Lavalier Wireless Microphone <br> <br>
+            <div style="text-align:left; font-size: 17px; ">   Key Features: <br> 
+          Model: WM-10 <br>
+           Microphone Polar Pattern: Omni-directional <br>
+           Battery Life: 4.5-Hour <br>
+          33' Wireless Distance to Phone/Tablet <br>
+          Noise Reduction On/Off Switch <br> <br>
+</div>
+
+       <div style="text-align: Center;">  ৳1,500.00 - ৳1,600.00 </div>
+
+        </div>
+    </div>
+
+    <div class="card" onclick="openDetails('Luucco AirWave Mini k2','Capture Professional-Quality Sound Anywhere with the Luucco AirWave Mini K2, a compact wireless lavalier microphone system designed for content creators, vloggers, educators, and mobile journalists. With a sleek design, superior noise cancellation, and universal compatibility, this dual mic setup delivers crystal-clear audio for smartphones, cameras, laptops, and more.','https://keyan.com.bd/web/image/product.product/461/image_1024/%5BMinik2%5D%20Luucco%20AirWave%20Mini%20k2%20Wireless%20Lavalier%20Microphone?unique=f484f85','https://alflip.com/product/luucco-airwave-mini-k2-wireless-microphone')">
+        <img src="https://keyan.com.bd/web/image/product.product/461/image_1024/%5BMinik2%5D%20Luucco%20AirWave%20Mini%20k2%20Wireless%20Lavalier%20Microphone?unique=f484f85">
+        <div class="title">Luucco AirWave Mini k2 Wireless Lavalier Microphone<br> <br>
+            <div style="text-align:left; font-size: 17px; ">   Key Features: <br> 
+          Model: Mini k2 <br>
+           Dual Microphone System <br>
+           Plug & Play – No App Required <br>
+          Stable 2.4GHz Wireless Transmission
+ <br>
+          High-Quality Sound with Noise Reduction
+ <br> 
+Long Battery Life
+<br>
+ <br>
+</div>
+
+       <div style="text-align: Center;">  ৳3,140.00 </div>
+
+        </div>
+    </div>
+
+    <div class="card" onclick="openDetails('ULANZI A100','The Ulanzi A100 Wireless Lavalier Microphone is your ultimate solution for professional-grade audio recording. Designed for creators in Bangladesh, this microphone offers unmatched convenience, superior sound quality, and universal compatibility. Whether you’re live broadcasting, gaming, vlogging, or conducting interviews, the Ulanzi A100 ensures every word is captured with clarity and precision. With features like dual-receiver sync, extended battery life, and a ready-to-go charging case, it’s perfect for content creators on the go. Find the best price in Bangladesh on Alflip.com today and elevate your audio game.','https://www.startech.com.bd/image/cache/catalog/microphone/ulanzi/a100/a100-500x500.webp','https://alflip.com/product/ulanzi-a100-wireless-lavalier-microphone')">
+
+        <img src="https://www.startech.com.bd/image/cache/catalog/microphone/ulanzi/a100/a100-500x500.webp">
+
+        <div class="title">ULANZI A100 Wireless Lavalier Microphone Lapel Mic for Camera and Phone Type<br> <br>
+            <div style="text-align:left; font-size: 17px; ">   Key Features: <br> 
+          Dual-Receiver Sync  <br>
+           Universal Compatibility   <br>
+           Invisible Wear  <br>
+          Extended Recording   <br>
+          Dual-Channel Recording  <br> 
+          High-Quality Audio  <br>
+          Windproof Sweater <br> <br>
+</div>
+
+       <div style="text-align: Center;">  ৳2,800.00 </div>
+
+
+        </div>
+    </div>
+
+    <div class="card" onclick="openDetails('ULANZI A30','Take your content creation to the next level with the ULANZI A30 Tiny Magnetic Wireless Lavalier Mini Microphone, now available in Bangladesh at the best price. Specially designed for vloggers, interviewers, educators, and content creators, this lightweight and ultra-compact wireless microphone ensures crystal-clear, professional-quality audio no matter where you record.','https://artronyx.com/wp-content/uploads/2025/07/20250724_145742_0000.png','https://alflip.com/product/ulanzi-a30-tiny-wireless-lavalier-microphone')">
+        <img src="https://artronyx.com/wp-content/uploads/2025/07/20250724_145742_0000.png">
+        <div class="title">ULANZI A30 Tiny Mic Magnetic Wireless Lavalier Microphone Mini Size<br> <br>
+            <div style="text-align:left; font-size: 17px; ">   Key Features: <br> 
+          Crystal-Clear Professional Audio <br>
+           Ultra-Light Magnetic Design  <br>
+           Long Battery Life <br>
+          Fast Recharging   <br>
+          Stable Wireless Range  <br> 
+          Noise Reduction Accessories <br>
+         Perfect for Content Creators <br> <br>
+</div>
+
+       <div style="text-align: Center;">  ৳5,200.00 </div>
+
+        </div>
+    </div>
+
+    <div class="card" onclick="openDetails('ULANZI A30','Take your content to the next level with the Hollyland LARK M2 DUO 2-Person Wireless Combo Microphone System, now available in Bangladesh. This ultra-lightweight wireless mic set—each transmitter weighing only 9g—is a top choice for vloggers, YouTubers, filmmakers, podcasters, and live streamers looking for professional-grade sound without bulky gear.Designed for convenience and clarity, the LARK M2 delivers lossless 48 kHz, 24-bit audio with Environmental Noise Cancellation (ENC) and a transmission range up to 300 meters (1000ft). Whether you are shooting interviews on the streets of Dhaka or recording in a studio in Chittagong, the LARK M2 guarantees stable, crystal-clear audio.','https://camerabazar.net/wp-content/uploads/2024/01/Hollyland-LARK-M2-DUO-2.jpg','https://alflip.com/product/hollyland-lark-m2-wireless-combo-microphone')">
+        <img src="https://camerabazar.net/wp-content/uploads/2024/01/Hollyland-LARK-M2-DUO-2.jpg">
+        <div class="title">Hollyland LARK M2 Combo Wireless Microphone System 2.4 GHz<br> <br>
+            <div style="text-align:left; font-size: 17px; ">   Key Features: <br> 
+          Ultra-Lightweight Design <br>
+           Up to 300m Wireless Range   <br>
+           Extended Battery Life  <br>
+          Environmental Noise Cancellation (ENC)   <br>
+          App Control (LarkSound)  <br> 
+          Phone Shutter Control <br>
+         Dual Transmitters <br> 
+         Multiple Receiver Types <br>
+         Professional Audio Quality  <br>
+         Clip-On Mounting <br>
+         Plug-and-Play Ready  <br> <br>
+</div>
+
+       <div style="text-align: Center;">  ৳13,900.00 </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+function openDetails(title, desc, image, buyLink) {
+    localStorage.setItem("details", JSON.stringify({title, desc, image, buyLink}));
+    window.location.href = "details.html";
+}
+</script>
+
+
+</body>
+</html>
